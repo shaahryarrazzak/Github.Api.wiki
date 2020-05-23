@@ -1,3 +1,1 @@
-Welcome to the Github.Api wiki!
-
-[Project Presentation](files/SimpleGitClient-Apollo11.pdf "Project Presentation PDF")
+[Simple Git Server](https://docs.google.com/document/d/1yRbB4DANjGWs1yv3CSD8tttNOoiquzbo_UNAZkeuMgY/edit?usp=sharing)
